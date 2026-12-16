@@ -2,7 +2,7 @@
 title: "Conditional Gradients for Total Variation regularization with PDE constraints: a graph cuts approach"
 collection: publications
 category: manuscripts
-permalink: /publication/2009-10-01-paper-title-number-1
+permalink: /publication/GalerkinGCG
 excerpt: 'Joint work with: [José A. Iglesias](https://scholar.google.com/citations?user=SGkCSwUAAAAJ&hl=de) (University of Twente) and [Daniel Walter](https://scholar.google.com/citations?user=4dP_d_wAAAAJ&hl=de) (HU Berlin)'
 date: 2025-10-09
 venue: 'Computational Optimization and Applications'

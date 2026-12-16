@@ -2,10 +2,10 @@
 title: "Linear convergence of a one-cut conditional gradient method for total variation regularization"
 collection: publications
 category: conferences
-permalink: /publication/2010-10-01-paper-title-number-2
+permalink: /publication/LinearGCG
 excerpt: 'Joint work with: [José A. Iglesias](https://scholar.google.com/citations?user=SGkCSwUAAAAJ&hl=de) (University of Twente) and [Daniel Walter](https://scholar.google.com/citations?user=4dP_d_wAAAAJ&hl=de) (HU Berlin)'
 date: 2025-04-23
-venue: 'Arxiv'
+venue: 'To appear in SIAM Control and Optimization'
 paperurl: 'https://arxiv.org/pdf/2504.16899'
 citation: 'Cristinelli, G., Iglesias, J. A., Walter, D. (2025). &quot;Linear convergence of a one-cut conditional gradient method for total variation regularization.&quot; <i>arxiv</i>. 2504.16899.'
 ---

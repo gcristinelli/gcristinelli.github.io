@@ -2,7 +2,7 @@
 title: "Towards sparse optimization over convex loops: Equivalence of Square Root Velocity distance and Wasserstein-Fisher-Rao"
 collection: publications
 category: conferences
-permalink: /publication/2015-10-01-paper-title-number-3
+permalink: /publication/ElasticWFR
 excerpt: 'Joint work with: [José A. Iglesias](https://scholar.google.com/citations?user=SGkCSwUAAAAJ&hl=de) (University of Twente)'
 date: 2026-03-26
 venue: 'Arxiv'
