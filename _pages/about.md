@@ -33,8 +33,6 @@ I have been working on inverse problems with PDE constraints and sparse optimiza
   <figcaption class="research-video__caption">A discrete mean curvature flow with attractive/repulsive boundary conditions using graph cuts.<br><a href="https://github.com/gcristinelli/Discrete-Mean-Curvature">View the code on GitHub</a>.</figcaption>
 </figure>
 
-I am particularly interested in turning mathematical models into methods that are actually competitive in practice, and in understanding why effective heuristic methods are mathematically sound, especially in areas such as computer graphics and geometry processing. My technical work spans Python and C++ for finite element methods, optimization, and large-scale numerical computation.
-
 <figure class="research-video research-video--mobile research-video--right">
   <video class="research-video__media" controls muted playsinline preload="metadata" aria-label="Collision detection animation">
     <source src="{{ '/files/DEM.mp4' | relative_url }}" type="video/mp4">
@@ -48,7 +46,7 @@ I am particularly interested in turning mathematical models into methods that ar
 
 I am currently expanding my expertise towards computational geometry and simulation-driven design, with the goal of contributing to the development of next-generation engineering and design tools.
 
-I will be available for new opportunities starting October 2026. I am interested in junior or internship positions in R&D, as well as PostDoc positions with possible industry collaboration. I am open to relocation.
+**News:** In January 2027, I will be joining the [Centre for Analysis, Scientific Computing and Applications](https://casa.win.tue.nl/home/) at TUe as a PostDoc within the TESSERACT project.
 
 <div class="research-video-row">
   <figure class="research-video">
@@ -135,18 +133,6 @@ I will be available for new opportunities starting October 2026. I am interested
         <article class="mobile-one-page__item">
           <p class="mobile-one-page__meta">{{ post.date | date: "%Y" }}{% if post.venue %} · {{ post.venue }}{% endif %}</p>
           <h3>{{ post.title }}</h3>
-          {% if post.excerpt %}<p>{{ post.excerpt | markdownify | strip_html }}</p>{% endif %}
-        </article>
-      {% endfor %}
-    </div>
-  </section>
-
-  <section id="topics" class="mobile-one-page__section" aria-labelledby="topics-heading">
-    <h2 id="topics-heading">Notes</h2>
-    <div class="mobile-one-page__list">
-      {% for post in site.portfolio reversed %}
-        <article class="mobile-one-page__item">
-          <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
           {% if post.excerpt %}<p>{{ post.excerpt | markdownify | strip_html }}</p>{% endif %}
         </article>
       {% endfor %}
